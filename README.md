@@ -1,4 +1,3 @@
-# Online-Course-Platform
 # Online Course Platform Database
 
 ![Project cover](cover.png)
